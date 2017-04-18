@@ -1,4 +1,3 @@
-# Development Methodology
 The way we work on Groot is in a sort of bi-modal development mindset. 
 We have 2 sets of development going on at once: __hardening__ development and __feature__ development.
 
