@@ -1,4 +1,4 @@
-__Go__ (just us a linter basically):
+__Go__ (just use a linter basically):
 ```go
 //Function Signatures:
 func foo(arg1: int, arg2: bool) { 
