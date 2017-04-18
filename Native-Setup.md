@@ -31,11 +31,6 @@
     repo sync
     ```
 
-    - If you want to grab the latest ever just run the same command 
-5. Run the ```dev_spinup.sh``` script to start up a dev instance of groot (will grab the latest version of each service on github)
-6. Run the ```prod_spinup.sh``` script to start a production version of groot (will grab the latest version of each and place them in their respective containers, so you will need docker)
-
-# First Time Setup
 - Golang 
     + Install Software 
     ```sh
@@ -170,6 +165,10 @@
     mysql> CREATE DATABASE groot_quotes_service;
     ```
 ### Launching the App
+1. Run the ```dev_spinup.sh``` script to start up a dev instance of groot (will grab the latest version of each service on github)
+2. Run the ```prod_spinup.sh``` script to start a production version of groot (will grab the latest version of each and place them in their respective containers, so you will need docker)
+
+### Grabbing latest
 ```
-./dev_spinup.sh
+repo sync
 ```
