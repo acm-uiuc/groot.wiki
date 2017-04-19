@@ -43,4 +43,4 @@ __Ruby__:
   good indenting basically 
 
 __Python__:
-  You already have enough problems, we dont need to add anymore
+  Follow [pep8](https://www.python.org/dev/peps/pep-0008/)
