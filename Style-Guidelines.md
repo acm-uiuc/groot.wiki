@@ -22,21 +22,21 @@ if x == 1 {
 __JS__ (Use something like ESLint) 
 ```js
 //Function Signatures:
-function foo(arg1: int, arg2: bool) { 
+function foo(arg1, arg2) { 
 
 //if/else 
 if x == y {
-  return x
+  return x;
 }
-return y 
+return y; 
 
 //No non bracketed blocks
 //wrong:
 if x == 1
-  return true 
+  return true; 
 //correct:
 if x == 1 {
-  return true
+  return true;
 }
 ```
 __Ruby__: 
