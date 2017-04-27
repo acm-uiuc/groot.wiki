@@ -8,6 +8,11 @@ sudo docker-compose stop <groot-service>
 sudo docker-compose build <groot-service>
 sudo docker-compose up -d --no-deps <groot-service>
 ```
+
+or, alternatively:
+```
+sudo docker-compose up -d --no-deps --build <groot-service>
+```
 ## Viewing Logs
 `sudo docker-compose logs -f`
 
