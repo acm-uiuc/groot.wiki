@@ -2,6 +2,12 @@ Commands must be run in the `/groot/` folder
 ## Building
 `sudo docker-compose up -d --build`
 
+To only rebuild/redeploy one container:
+```
+sudo docker-compose stop <groot-service>
+sudo docker-compose build <groot-service>
+sudo docker-compose up -d --no-deps <groot-service>
+```
 ## Viewing Logs
 `sudo docker-compose logs -f`
 
