@@ -13,6 +13,11 @@ or, alternatively:
 ```
 sudo docker-compose up -d --no-deps --build <groot-service>
 ```
+
+### In Production
+
+Note that to use the production `docker-compose` manifest, you need to add `-f docker-compose-prod.yml` to your commands. (i.e. `sudo docker-compose -f docker-compose-prod.yml up -d --no-deps groot-api-gateway`)
+
 ## Viewing Logs
 `sudo docker-compose logs -f`
 
