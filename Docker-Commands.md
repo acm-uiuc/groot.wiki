@@ -25,6 +25,12 @@ Note that to use the production `docker-compose` manifest, you need to add `-f d
 ## Viewing Logs
 `sudo docker-compose logs -f`
 
+Alternatively, to view logs for a single service
+```
+sudo docker ps
+sudo docker logs <groot-service container-id>
+```
+
 ## Create a new client key
 First, stop the docker container holding the `api-gateway` and open a shell
 
