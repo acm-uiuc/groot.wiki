@@ -1,4 +1,6 @@
-Commands must be run in the `/groot/` folder
+Commands must be run in the `/groot/` folder, on the prod or beta host
+
+`ssh groot@acm.illinois.edu`
 ## Building
 `sudo docker-compose up -d --build`
 
@@ -24,9 +26,40 @@ Note that to use the production `docker-compose` manifest, you need to add `-f d
 `sudo docker-compose logs -f`
 
 ## Create a new client key
-`sudo docker-compose run groot-api-gateway ./build/groot-api-gateway -r <client_name>`
+First, stop the docker container holding the `api-gateway` and open a shell
+
+```
+sudo docker-compose -f docker-compose-prod.yml stop groot-api-gateway
+sudo docker-compose -f docker-compose-prod.yml run groot-api-gateway /bin/bash
+```
+
+Then, once you're in the container, register a client
+
+`
+./build/groot-api-gateway -r <client-name>
+`
+
+Finally, start the container again
+
+`sudo docker-compose -f docker-compose-prod.yml start groot-api-gateway`
+
 
 ## Check a client key
-`sudo docker-compose run groot-api-gateway ./build/groot-api-gateway -c <client_key>`
+First, stop the docker container holding the `api-gateway` and open a shell
+
+```
+sudo docker-compose -f docker-compose-prod.yml stop groot-api-gateway
+sudo docker-compose -f docker-compose-prod.yml run groot-api-gateway /bin/bash
+```
+
+Then, once you're in the container, register a client
+
+`
+./build/groot-api-gateway -c <client-key>
+`
+
+Finally, start the container again
+
+`sudo docker-compose -f docker-compose-prod.yml start groot-api-gateway`
 
 
